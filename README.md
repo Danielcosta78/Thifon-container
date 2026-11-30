@@ -1,5 +1,7 @@
 # Typhoon Container Port: Photoreal Chest Cam
-https://danielcosta78.github.io/Thifon-container/
+
+https://danielcosta78.github.io/Thifon-container/template/typhoon-container-terminal/index.html
+
 Version 1.1.0 · web output · three.js, webgl, glsl, canvas2d, css, web-audio
 
 A first-person three.js scene built to pass for real night footage: a container port in a typhoon through a chest-strapped action cam, with the lookdev loop that got it there.
